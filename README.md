@@ -70,28 +70,64 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "query": "string",
-  "url": "https://example.com/...",
-  "listing_type": "string",
-  "total_results": 0,
+  "query": "Austin",
+  "url": "https://www.zillow.com/homes/Austin_rb/",
+  "listing_type": "sale",
+  "total_results": 41,
   "results": [
     {
-      "zpid": "1234567890",
-      "url": "https://example.com/...",
-      "price": "string",
-      "unformatted_price": 0.0,
-      "address": "string",
-      "beds": 0.0,
-      "baths": 0.0,
-      "area_sqft": 0.0,
-      "property_type": "string",
-      "status_text": "string",
-      "img_src": "https://example.com/...",
-      "broker_name": "string",
-      "latitude": 0.0,
-      "longitude": 0.0,
-      "zestimate": 0.0,
-      "rent_zestimate": 0.0
+      "zpid": "29503576",
+      "url": "https://www.zillow.com/homedetails/7706-Cloudberry-Cir-Austin-TX-78745/29503576_zpid/",
+      "price": "$375,000",
+      "unformatted_price": 375000,
+      "address": "7706 Cloudberry Cir, Austin, TX 78745",
+      "beds": 3,
+      "baths": 2,
+      "area_sqft": 1090,
+      "property_type": "SINGLE_FAMILY",
+      "status_text": "Active",
+      "img_src": "https://photos.zillowstatic.com/fp/9fc796e9cfd9a01c0d711f93bc21a056-p_e.jpg",
+      "broker_name": "eXp Realty, LLC",
+      "latitude": 30.185076,
+      "longitude": -97.790596,
+      "zestimate": 370000,
+      "rent_zestimate": 2188
+    },
+    {
+      "zpid": "29434579",
+      "url": "https://www.zillow.com/homedetails/1101-Silverton-Ct-Austin-TX-78753/29434579_zpid/",
+      "price": "$312,000",
+      "unformatted_price": 312000,
+      "address": "1101 Silverton Ct, Austin, TX 78753",
+      "beds": 3,
+      "baths": 3,
+      "area_sqft": 1328,
+      "property_type": "SINGLE_FAMILY",
+      "status_text": "Active",
+      "img_src": "https://photos.zillowstatic.com/fp/8c39775c61383a44fe29c4878a34efbf-p_e.jpg",
+      "broker_name": "Sprout Realty",
+      "latitude": 30.384905,
+      "longitude": -97.66158,
+      "zestimate": 308600,
+      "rent_zestimate": 2121
+    },
+    {
+      "zpid": "339448019",
+      "url": "https://www.zillow.com/homedetails/8817-Whitter-Dr-84-Austin-TX-78747/339448019_zpid/",
+      "price": "$325,000",
+      "unformatted_price": 325000,
+      "address": "8817 Whitter Dr #84, Austin, TX 78747",
+      "beds": 3,
+      "baths": 3,
+      "area_sqft": 1844,
+      "property_type": "CONDO",
+      "status_text": "Active",
+      "img_src": "https://photos.zillowstatic.com/fp/58b44dbc2b0d59b6ec45fdfcde48b7b3-p_e.jpg",
+      "broker_name": "Christies Intl Real Estate Lone Star",
+      "latitude": 30.154953,
+      "longitude": -97.7573,
+      "zestimate": 320200,
+      "rent_zestimate": 1868
     }
   ],
   "_metadata": {
@@ -136,44 +172,29 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "url": "https://example.com/...",
-  "title": "string",
-  "description": "string",
-  "profile_photo": "https://example.com/...",
-  "name": "string",
-  "email": "user@example.com",
-  "phone": "string",
-  "cell_phone": "string",
-  "office_phone": "string",
-  "broker_phone": "string",
-  "business_name": "string",
-  "rating": 0.0,
-  "review_count": 0,
-  "is_top_agent": false,
-  "address": {
-    "street": "string",
-    "city": "string",
-    "state": "string",
-    "zipcode": "string"
-  },
-  "service_areas": [
-    "string"
-  ],
-  "licenses": [
-    "string"
-  ],
-  "specialties": [
-    "string"
-  ],
-  "languages": [
-    "string"
-  ],
-  "website": "string",
-  "about_me": "string",
-  "query": "string",
-  "total_agents": 0,
+  "type": "directory",
+  "location": "Austin, TX",
+  "url": "https://www.zillow.com/professionals/real-estate-agent-reviews/austin-tx/",
+  "total_agents": 15,
   "agents": [
-    {}
+    {
+      "name": "Status: TEAM 5.0 stars (3,146) Realty Austin Compass Realty Austin Compass $17K - $5M team price range 284 team sales last 12 months 11,685 team sales in Austin",
+      "profile_url": "https://www.zillow.com/profile/Realty%20Austin",
+      "phone": "",
+      "email": ""
+    },
+    {
+      "name": "Status: TEAM 5.0 stars (2,247) Eric Bramlett Bramlett Partners $99K - $9M team price range 722 team sales last 12 months 3,372 team sales in Austin",
+      "profile_url": "https://www.zillow.com/profile/ericbramlett",
+      "phone": "",
+      "email": ""
+    },
+    {
+      "name": "Status: TEAM 5.0 stars (831) Lindsay Neuren Compass RE $150K - $12M team price range 346 team sales last 12 months 1,454 team sales in Austin",
+      "profile_url": "https://www.zillow.com/profile/speedandneurengroup",
+      "phone": "",
+      "email": ""
+    }
   ],
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
@@ -219,87 +240,151 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "url": "https://example.com/...",
-  "title": "string",
-  "description": "string",
-  "primary_photo": "https://example.com/...",
-  "zpid": "1234567890",
-  "price": 0.0,
-  "zestimate": 0.0,
-  "rent_zestimate": 0.0,
-  "bedrooms": 0.0,
-  "bathrooms": 0.0,
-  "living_area_sqft": 0.0,
-  "year_built": 0.0,
-  "home_type": "string",
-  "home_status": "string",
-  "days_on_zillow": 0.0,
+  "url": "https://www.zillow.com/homedetails/8817-Whitter-Dr-84-Austin-TX-78747/339448019_zpid/",
+  "title": "8817 Whitter Dr #84, Austin, TX 78747 | MLS #2117803 | Zillow",
+  "description": "Zillow has 36 photos of this $325,000 3 beds, 3 baths, 1,844 Square Feet condo home located at 8817 Whitter Dr #84, Austin, TX 78747 built in 2020. MLS #2117803.",
+  "primary_photo": "https://photos.zillowstatic.com/fp/58b44dbc2b0d59b6ec45fdfcde48b7b3-cc_ft_1536.jpg",
+  "zpid": "339448019",
+  "price": 325000,
+  "zestimate": 320200,
+  "rent_zestimate": 1868,
+  "bedrooms": 3,
+  "bathrooms": 3,
+  "living_area_sqft": 1844,
+  "year_built": 2020,
+  "home_type": "CONDO",
+  "home_status": "FOR_SALE",
+  "days_on_zillow": 6,
   "address": {
-    "street": "string",
-    "city": "string",
-    "state": "string",
-    "zipcode": "string"
+    "street": "8817 Whitter Dr #84",
+    "city": "Austin",
+    "state": "TX",
+    "zipcode": "78747"
   },
-  "latitude": 0.0,
-  "longitude": 0.0,
+  "latitude": 30.154953,
+  "longitude": -97.7573,
   "photos": [
-    "https://example.com/..."
+    "https://photos.zillowstatic.com/fp/58b44dbc2b0d59b6ec45fdfcde48b7b3-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/9808bd984c8b802985f518d40d6ab3c4-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/8f8ac7b14ccde7cb280fce6831229d76-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/45d2631939b2050b1c27ade81ef9f29f-cc_ft_1536.jpg",
+    "https://photos.zillowstatic.com/fp/84561cf5b977aebe61692074e9ebc3bb-cc_ft_1536.jpg"
   ],
   "price_history": [
-    "string"
+    {
+      "date": "2026-12-09",
+      "time": 1796774400000,
+      "price": 325000,
+      "pricePerSquareFoot": 176,
+      "priceChangeRate": 0,
+      "event": "Listed for sale",
+      "source": "Unlock MLS",
+      "buyerAgent": null,
+      "sellerAgent": null,
+      "showCountyLink": false,
+      "postingIsRental": false,
+      "attributeSource": {
+        "infoString1": "2117803",
+        "infoString2": "Unlock MLS",
+        "infoString3": "https://photos.zillowstatic.com/fp/410aa80cbd8a38ab49e64bd71d94162b-zillow_web_logo_inf_11.jpg"
+      }
+    }
   ],
   "tax_history": [
-    "string"
+    {
+      "time": 1765804896761,
+      "taxPaid": 9277.02,
+      "taxIncreaseRate": -0.129247,
+      "value": 395362,
+      "valueIncreaseRate": -0.15323724
+    },
+    {
+      "time": 1734268896761,
+      "taxPaid": 10654.02,
+      "taxIncreaseRate": -0.03331234,
+      "value": 466910,
+      "valueIncreaseRate": -0.106419705
+    },
+    {
+      "time": 1702646496761,
+      "taxPaid": 11021.16,
+      "taxIncreaseRate": -0.013393883,
+      "value": 522516,
+      "valueIncreaseRate": 0.01732614
+    }
   ],
   "schools_and_neighborhood": {
-    "neighborhood": "string",
+    "neighborhood": "Bluff Springs",
     "assigned_schools": [
       {
-        "level": "string",
-        "name": "string",
-        "grades": "string",
-        "distance_miles": 0.0,
-        "greatschools_rating": 0.0
-      }
-    ],
-    "shopping_centers": [
+        "level": "Primary",
+        "name": "Blazier Elementary School",
+        "grades": "PK-6",
+        "distance_miles": 0.4,
+        "greatschools_rating": 6
+      },
       {
-        "name": "string",
-        "distance": "string",
-        "drive_time": "string"
+        "level": "Middle",
+        "name": "Paredes Middle School",
+        "grades": "6-8",
+        "distance_miles": 3.3,
+        "greatschools_rating": 2
       }
     ],
-    "walk_score": 0.0,
-    "transit_score": 0.0,
-    "bike_score": 0.0,
-    "flood_hazard_score": "string"
+    "shopping_centers": [],
+    "walk_score": null,
+    "transit_score": null,
+    "bike_score": null,
+    "flood_hazard_score": null
   },
   "schools": [
-    "string"
+    {
+      "level": "Primary",
+      "name": "Blazier Elementary School",
+      "grades": "PK-6",
+      "distance_miles": 0.4,
+      "greatschools_rating": 6
+    },
+    {
+      "level": "Middle",
+      "name": "Paredes Middle School",
+      "grades": "6-8",
+      "distance_miles": 3.3,
+      "greatschools_rating": 2
+    },
+    {
+      "level": "High",
+      "name": "Akins High School",
+      "grades": "9-12",
+      "distance_miles": 2.6,
+      "greatschools_rating": 4
+    }
   ],
-  "neighborhood": "string",
-  "shopping_centers": [
-    "string"
-  ],
-  "hoa_fee": 0.0,
-  "lot_size": "string",
+  "neighborhood": "Bluff Springs",
+  "shopping_centers": [],
+  "hoa_fee": "$60 monthly",
+  "lot_size": "4,255 sqft",
   "heating": [
-    "string"
+    "Central"
   ],
   "cooling": [
-    "string"
+    "Ceiling Fan(s)",
+    "Central Air"
   ],
   "parking": [
-    "string"
+    "Detached",
+    "Driveway",
+    "Garage",
+    "Garage Door Opener"
   ],
   "agent": {
-    "name": "string",
-    "phone": "string",
-    "email": "user@example.com",
-    "broker_name": "string",
-    "broker_phone": "string",
-    "mls_id": "1234567890",
-    "mls_name": "string"
+    "name": "Brooke Roeder",
+    "phone": "+1 555-0100",
+    "email": null,
+    "broker_name": "Christies Intl Real Estate Lone Star",
+    "broker_phone": "+1 555-0100",
+    "mls_id": "2117803",
+    "mls_name": "Unlock MLS"
   },
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",

@@ -30,7 +30,7 @@ def first_url(data, pattern):
 
 
 def zillow_search(dg):
-    """Zillow Property Search: Search homes for sale or rent on Zillow by city, neighborhood, or ZIP code."""
+    """Zillow Property Search: Search homes for sale, for rent or recently sold on Zillow by city, neighborhood, or ZIP code."""
     return dg.call(
         "zillow-search",
         query="Austin",

@@ -8,7 +8,7 @@ Scrape Zillow with a JSON API. This repo has working Python examples for DataGur
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [Zillow Property Search](#zillow-property-search) | Search homes for sale or rent on Zillow by city, neighborhood, or ZIP code. | $0.0012 | [https://dataguru.cc/apis/zillow-search/](https://dataguru.cc/apis/zillow-search/) |
+| [Zillow Property Search](#zillow-property-search) | Search homes for sale, for rent or recently sold on Zillow by city, neighborhood, or ZIP code. | $0.0012 | [https://dataguru.cc/apis/zillow-search/](https://dataguru.cc/apis/zillow-search/) |
 | [Zillow Real Estate Agents](#zillow-real-estate-agents) | Search top real estate agents and brokers on Zillow with ratings and recent sales. | $0.0012 | [https://dataguru.cc/apis/zillow-agents/](https://dataguru.cc/apis/zillow-agents/) |
 | [Zillow Property Details](#zillow-property-details) | Scrape comprehensive Zillow home details, Zestimate, price history, property taxes, and school data. | $0.0022 | [https://dataguru.cc/apis/zillow-property-details/](https://dataguru.cc/apis/zillow-property-details/) |
 
@@ -42,7 +42,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 
 ### Zillow Property Search
 
-Search homes for sale or rent on Zillow by city, neighborhood, or ZIP code.
+Search homes for sale, for rent or recently sold on Zillow by city, neighborhood, or ZIP code.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/zillow/search`
 - Price: $0.0012 per successful request ($1.20 per 1,000)
@@ -52,10 +52,10 @@ Search homes for sale or rent on Zillow by city, neighborhood, or ZIP code.
 
 | Parameter | Type | Required | Description |
 | --- | --- | --- | --- |
-| `listing_type` | string | no | Listing type: sale, rent Default: `sale`. |
+| `listing_type` | string | no | Listing type: sale, rent or sold Default: `sale`. Allowed: `sale`, `rent`, `sold`. |
 | `query` | string | yes | City, State or ZIP, e.g. Austin, TX |
 
-**Response fields:** `query`, `url`, `listing_type`, `total_results`, `results`, plus `_metadata`
+**Response fields:** `query`, `url`, `region`, `listing_type`, `total_results`, `results`, plus `_metadata`
 
 ```bash
 curl -X POST "https://api.dataguru.cc/api/v1/zillow/search" \

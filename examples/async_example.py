@@ -1,8 +1,8 @@
 """Zillow scraper API: asyncio + httpx example.
 
 Runs DataGuru's Zillow APIs and prints the JSON they return:
-  - Zillow Property Search: $0.0012 per successful request ($1.20 per 1,000)
-  - Zillow Real Estate Agents: $0.0012 per successful request ($1.20 per 1,000)
+  - Zillow Property Search: $0.002 per successful request ($2.00 per 1,000)
+  - Zillow Real Estate Agents: $0.0017 per successful request ($1.70 per 1,000)
   - Zillow Property Details: $0.0022 per successful request ($2.20 per 1,000)
 
 Setup:

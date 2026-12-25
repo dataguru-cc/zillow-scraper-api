@@ -2,14 +2,14 @@
 
 Scrape Zillow with a JSON API. This repo has working Python examples for DataGuru's Zillow scraper APIs: Zillow Property Search, Zillow Real Estate Agents and Zillow Property Details.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0012 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0017 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## Zillow APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [Zillow Property Search](#zillow-property-search) | Search homes for sale, for rent or recently sold on Zillow by city, neighborhood, or ZIP code. | $0.0012 | [https://dataguru.cc/apis/zillow-search/](https://dataguru.cc/apis/zillow-search/) |
-| [Zillow Real Estate Agents](#zillow-real-estate-agents) | Search top real estate agents and brokers on Zillow with ratings and recent sales. | $0.0012 | [https://dataguru.cc/apis/zillow-agents/](https://dataguru.cc/apis/zillow-agents/) |
+| [Zillow Property Search](#zillow-property-search) | Search homes for sale, for rent or recently sold on Zillow by city, neighborhood, or ZIP code. | $0.002 | [https://dataguru.cc/apis/zillow-search/](https://dataguru.cc/apis/zillow-search/) |
+| [Zillow Real Estate Agents](#zillow-real-estate-agents) | Search top real estate agents and brokers on Zillow with ratings and recent sales. | $0.0017 | [https://dataguru.cc/apis/zillow-agents/](https://dataguru.cc/apis/zillow-agents/) |
 | [Zillow Property Details](#zillow-property-details) | Scrape comprehensive Zillow home details, Zestimate, price history, property taxes, and school data. | $0.0022 | [https://dataguru.cc/apis/zillow-property-details/](https://dataguru.cc/apis/zillow-property-details/) |
 
 ## Quick start
@@ -45,7 +45,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Search homes for sale, for rent or recently sold on Zillow by city, neighborhood, or ZIP code.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/zillow/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.002 per successful request ($2.00 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/zillow-search/
 - Documentation: https://dataguru.cc/documentation/zillow-search/
@@ -148,7 +148,7 @@ Values are type placeholders from the API's published schema, not real data.
 Search top real estate agents and brokers on Zillow with ratings and recent sales.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/zillow/agents`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0017 per successful request ($1.70 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/zillow-agents/
 - Documentation: https://dataguru.cc/documentation/zillow-agents/
